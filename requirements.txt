@@ -1,0 +1,10 @@
+playwright
+playwright-stealth
+requests
+beautifulsoup4
+lxml
+pandas
+tqdm
+pysocks
+stem
+requests[socks]
